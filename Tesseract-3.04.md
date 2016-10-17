@@ -37,6 +37,7 @@ build.sbt에 라이브러리 종속성에 붙여넣기 한 후 샘플코드를 �
 ```
 import java.io.File
 import net.sourceforge.tess4j._
+
 class TesseractExample {
     val imageFile:File = new File("/home/yunwansu/test_sample.png");
     val instance:ITesseract = new Tesseract();  // JNA Interface Mapping    
