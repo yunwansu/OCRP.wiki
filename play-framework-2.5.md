@@ -84,4 +84,3 @@ activator run
 (Server started, use Ctrl+D to stop and go back to the console...)
 ```
 서버가 시작되면 웹브라우저를 통해서 아이피를 입력하여 접속한다.
- -> 121.134.178.250:9000 입력
