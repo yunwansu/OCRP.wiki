@@ -28,7 +28,8 @@ tesseract 이미지파일명 출력파일명 언어 순서이다.
 tesseract images.png output -l kor+eng
 ```
 ### Tess4j사용하기 ###
-Tesseract는 llibtesseract를 이용하여 개발을 한다. 하지만 libtesseract는 c/c++ api로 빌드 되었기 때문에 java로 작성된 wrapper를 사용해야 한다.
+Tesseract는 llibtesseract를 이용하여 개발을 한다.
+ 하지만 libtesseract는 c/c++ api로 빌드 되었기 때문에 java로 작성된 wrapper를 사용해야 한다.
 
 라이브러리를 받기 위해 search.maven.org에서 tess4j를 검색하여 라이브러리를 복사한다.
 build.sbt에 라이브러리 종속성에 붙여넣기 한 후 샘플코드를 작성한다.
